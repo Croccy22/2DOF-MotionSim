@@ -43,6 +43,10 @@ Design stage. The parts are on hand and the measurements are being gathered. Fra
 - **Sensor wiring.** Shielded cable, with the screen grounded at the Arduino end.
 - **Sensor holder.** 3D printed in PETG, ASA or ABS. Not PLA, because of motor heat.
 
+## Space
+
+1829 × 1016 mm (6 ft × 40 in), in a corner with walls on two sides. The rig can be pulled out a little when in use.
+
 ## Driver
 
 176 cm, 92 kg, 77 cm inside leg. The frame is designed for a 120 kg rider.
@@ -84,7 +88,6 @@ The parts from the first rig, kept for reference.
 - Rod-end thread and eye size
 - Belt lengths on hand
 - Sabertooth model and current settings, and the braking resistor values
-- Floor space available
 
 ## Materials
 
