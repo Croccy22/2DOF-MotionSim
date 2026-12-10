@@ -22,7 +22,7 @@ Design stage. The parts are on hand and the measurements are being gathered. Fra
 
 | Part | Details | Status |
 |---|---|---|
-| Motors (×2) | KSTONE KS-90WZYJ-50K, 24 VDC, 350 W, 60 rpm, right-angle worm gearbox (probably 50:1). 20 mm keyed output shaft. Probably fitted with an electromagnetic brake | Have |
+| Motors (×2) | KSTONE KS-90WZYJ-50K, 24 VDC, 350 W, 60 rpm, right-angle worm gearbox (probably 50:1). Ø20 output shaft with a 5 mm key, 35 mm stick-out, tapped centre hole in the end. Probably fitted with an electromagnetic brake | Have |
 | Motor driver | Sabertooth 2x32 (to confirm), with ceramic braking resistors for the regen clamp | Have |
 | Power supplies | S-600-24, 24 V 25 A (600 W). **Set the input switch to 230 V** | Have |
 | Controller | Arduino, running SMC3 firmware or similar | Have |
@@ -67,7 +67,7 @@ The motor crank, made from 10 mm 6082-T6 plate and cut on a 3018 CNC.
 | Crank length (centres) | 80 mm, a placeholder until the geometry is done |
 | Thickness | 10 mm |
 | Hub / eye | Ø50 / R18 |
-| Bore | Ø20, 6 mm keyway, 2.8 mm deep into the hub (key size to confirm) |
+| Bore | Ø20, 5 mm keyway, 2.3 mm deep into the hub (key height to confirm) |
 | Clamp | 3.2 mm slot, M5 pinch bolt drilled in from the edge |
 | Rod-end hole | Ø10.2 (M10) |
 
@@ -83,7 +83,7 @@ The parts from the first rig, kept for reference.
 ## Still to measure
 
 - U-joint: clean, grease and check for play
-- Motor shaft key size, shaft length, gearbox face bolt pattern, body length
+- Motor key height, shaft-end thread size, gearbox face bolt pattern and depths, body length
 - Rod-end thread and eye size
 - Belt lengths on hand
 - Sabertooth model and current settings, and the braking resistor values
