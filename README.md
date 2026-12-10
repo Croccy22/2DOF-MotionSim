@@ -22,7 +22,7 @@ Design stage. The parts are on hand and the measurements are being gathered. Fra
 
 | Part | Details | Status |
 |---|---|---|
-| Motors (×2) | KSTONE KS-90WZYJ-50K, 24 VDC, 350 W, 60 rpm, right-angle worm gearbox (probably 50:1). Ø20 output shaft with a 5 mm key, 35 mm stick-out, tapped centre hole in the end. Probably fitted with an electromagnetic brake | Have |
+| Motors (×2) | KSTONE KS-90WZYJ-50K, 24 VDC, 350 W, 60 rpm, right-angle worm gearbox, 50:1. Ø20 output shaft, 35 mm stick-out, M5 tapped end. Full dimensions in [docs/motor-gearbox.md](docs/motor-gearbox.md). Probably fitted with an electromagnetic brake | Have |
 | Motor driver | Sabertooth 2x32 (to confirm), with ceramic braking resistors for the regen clamp | Have |
 | Power supplies | S-600-24, 24 V 25 A (600 W). **Set the input switch to 230 V** | Have |
 | Controller | Arduino, running SMC3 firmware or similar | Have |
@@ -83,7 +83,7 @@ The parts from the first rig, kept for reference.
 ## Still to measure
 
 - U-joint: clean, grease and check for play
-- Motor key height, shaft-end thread size, gearbox face bolt pattern and depths, body length
+- Motor: keyway width (5 or 6 mm?), and check the datasheet hole pattern and body length against the real motor
 - Rod-end thread and eye size
 - Belt lengths on hand
 - Sabertooth model and current settings, and the braking resistor values
