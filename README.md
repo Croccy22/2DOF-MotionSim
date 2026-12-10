@@ -28,7 +28,7 @@ Design stage. The parts are on hand and the measurements are being gathered. Fra
 | Controller | Arduino, running SMC3 firmware or similar | Have |
 | Position sensors (×2) | TT Electronics/BI 6127V1A180L.5 Hall effect, 180° electrical, 5 V supply | Have |
 | Sensor drive | GT2 6 mm belt. Changing to 1:1 with two 80T pulleys: 20 mm bore on the motor, 6.35 mm on the sensor | 80T sensor pulleys ordered |
-| Seat | Next Level Racing ERS5 (reclining) on slider rails. Mounting holes 354 mm side to side × 303 mm front to back (centres, furthest holes) | Have |
+| Seat | Next Level Racing ERS5 (reclining) on slider rails. Mounting holes Ø9 (M8 clearance), 354 mm side to side × 303 mm front to back (centres, furthest holes) | Have |
 | Wheel / pedals / shifter | Logitech G29 + shifter | Have |
 | U-joint | From the original rig. Round flanges top and bottom, 5 mm thick, each with 4 × Ø8 mm holes (M8 bolts) on a 36 mm square (50.9 mm PCD). 65 mm overall height | Have |
 | Rod ends | From the original rig. Size to confirm, M10 preferred | Have |
@@ -82,7 +82,6 @@ The parts from the first rig, kept for reference.
 
 ## Still to measure
 
-- Seat mounting bolt size
 - U-joint: clean, grease and check for play
 - Motor shaft key size, shaft length, gearbox face bolt pattern, body length
 - Rod-end thread and eye size
